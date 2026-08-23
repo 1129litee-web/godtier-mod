@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "godtier",
+  "version": "${version}",
+  "name": "God Tier Gear",
+  "description": "Adds unbreakable god-tier armor and tools with infinite durability.",
+  "authors": ["You"],
+  "contact": {},
+  "license": "CC0-1.0",
+  "icon": "assets/godtier/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.godtier.GodTierMod"],
+    "client": ["com.godtier.GodTierModClient"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": "~26.2",
+    "java": ">=25"
+  }
+}
